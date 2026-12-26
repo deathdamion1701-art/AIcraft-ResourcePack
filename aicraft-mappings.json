@@ -1,0 +1,723 @@
+{
+  "format_version": 2,
+  "items": {
+    "minecraft:clock": [
+      {
+        "type": "legacy",
+        "custom_model_data": 100901,
+        "bedrock_identifier": "aicraft:aicraft_birthday_medal_2026_clock_cmd",
+        "display_name": "Geburtstagsmedaille",
+        "bedrock_options": {
+          "icon": "aicraft_birthday_medal_2026"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "aicraft:birthday_medal_2026",
+        "bedrock_identifier": "aicraft:aicraft_birthday_medal_2026_clock_model",
+        "display_name": "Geburtstagsmedaille",
+        "bedrock_options": {
+          "icon": "aicraft_birthday_medal_2026"
+        }
+      }
+    ],
+    "minecraft:copper_chestplate": [
+      {
+        "type": "legacy",
+        "custom_model_data": 261202,
+        "bedrock_identifier": "aicraft:aicraft_seraph_copper_copper_chestplate_cmd",
+        "display_name": "Seraph-Brustplatte (copper)",
+        "bedrock_options": {
+          "icon": "aicraft_seraph_copper",
+          "protection_value": 4
+        }
+      }
+    ],
+    "minecraft:diamond_axe": [
+      {
+        "type": "legacy",
+        "custom_model_data": 260102,
+        "bedrock_identifier": "aicraft:aicraft_citizentrial_axe_diamond_diamond_axe_cmd",
+        "display_name": "Axt der alten Wurzeln",
+        "bedrock_options": {
+          "icon": "aicraft_citizentrial_axe_diamond",
+          "display_handheld": true
+        }
+      }
+    ],
+    "minecraft:diamond_chestplate": [
+      {
+        "type": "legacy",
+        "custom_model_data": 261204,
+        "bedrock_identifier": "aicraft:aicraft_seraph_diamond_diamond_chestplate_cmd",
+        "display_name": "Seraph-Brustplatte (diamond)",
+        "bedrock_options": {
+          "icon": "aicraft_seraph_diamond",
+          "protection_value": 8
+        }
+      }
+    ],
+    "minecraft:diamond_hoe": [
+      {
+        "type": "legacy",
+        "custom_model_data": 260105,
+        "bedrock_identifier": "aicraft:aicraft_citizentrial_ancient_hoe_diamond_hoe_cmd",
+        "display_name": "Antike Hacke",
+        "bedrock_options": {
+          "icon": "aicraft_citizentrial_ancient_hoe",
+          "display_handheld": true
+        }
+      }
+    ],
+    "minecraft:diamond_pickaxe": [
+      {
+        "type": "legacy",
+        "custom_model_data": 250003,
+        "bedrock_identifier": "aicraft:aicraft_ascension_pickaxe_diamond_pickaxe_cmd",
+        "display_name": "Ascension Pickaxe",
+        "bedrock_options": {
+          "icon": "aicraft_ascension_pickaxe",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "definition",
+        "model": "aicraft:ascension_pickaxe",
+        "bedrock_identifier": "aicraft:aicraft_ascension_pickaxe_diamond_pickaxe_model",
+        "display_name": "Ascension Pickaxe",
+        "bedrock_options": {
+          "icon": "aicraft_ascension_pickaxe",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 260101,
+        "bedrock_identifier": "aicraft:aicraft_citizentrial_pickaxe_diamond_diamond_pickaxe_cmd",
+        "display_name": "Hammer des vergessenen Steins",
+        "bedrock_options": {
+          "icon": "aicraft_citizentrial_pickaxe_diamond",
+          "display_handheld": true
+        }
+      }
+    ],
+    "minecraft:diamond_shovel": [
+      {
+        "type": "legacy",
+        "custom_model_data": 260104,
+        "bedrock_identifier": "aicraft:aicraft_citizentrial_shovel_diamond_diamond_shovel_cmd",
+        "display_name": "Spaten der vergessenen Erde",
+        "bedrock_options": {
+          "icon": "aicraft_citizentrial_shovel_diamond",
+          "display_handheld": true
+        }
+      }
+    ],
+    "minecraft:diamond_sword": [
+      {
+        "type": "legacy",
+        "custom_model_data": 250002,
+        "bedrock_identifier": "aicraft:aicraft_morning_blade_diamond_sword_cmd",
+        "display_name": "Morningblade",
+        "bedrock_options": {
+          "icon": "aicraft_morning_blade",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "definition",
+        "model": "aicraft:morning_blade",
+        "bedrock_identifier": "aicraft:aicraft_morning_blade_diamond_sword_model",
+        "display_name": "Morningblade",
+        "bedrock_options": {
+          "icon": "aicraft_morning_blade",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 260103,
+        "bedrock_identifier": "aicraft:aicraft_citizentrial_sword_diamond_diamond_sword_cmd",
+        "display_name": "Klinge der ersten Glut",
+        "bedrock_options": {
+          "icon": "aicraft_citizentrial_sword_diamond",
+          "display_handheld": true
+        }
+      }
+    ],
+    "minecraft:golden_axe": [
+      {
+        "type": "legacy",
+        "custom_model_data": 260102,
+        "bedrock_identifier": "aicraft:aicraft_citizentrial_axe_gold_golden_axe_cmd",
+        "display_name": "Axt der alten Wurzeln",
+        "bedrock_options": {
+          "icon": "aicraft_citizentrial_axe_gold",
+          "display_handheld": true
+        }
+      }
+    ],
+    "minecraft:golden_chestplate": [
+      {
+        "type": "legacy",
+        "custom_model_data": 261203,
+        "bedrock_identifier": "aicraft:aicraft_seraph_gold_golden_chestplate_cmd",
+        "display_name": "Seraph-Brustplatte (gold)",
+        "bedrock_options": {
+          "icon": "aicraft_seraph_gold",
+          "protection_value": 5
+        }
+      }
+    ],
+    "minecraft:golden_hoe": [
+      {
+        "type": "legacy",
+        "custom_model_data": 260105,
+        "bedrock_identifier": "aicraft:aicraft_citizentrial_ancient_hoe_golden_hoe_cmd",
+        "display_name": "Antike Hacke",
+        "bedrock_options": {
+          "icon": "aicraft_citizentrial_ancient_hoe",
+          "display_handheld": true
+        }
+      }
+    ],
+    "minecraft:golden_pickaxe": [
+      {
+        "type": "legacy",
+        "custom_model_data": 250003,
+        "bedrock_identifier": "aicraft:aicraft_ascension_pickaxe_golden_pickaxe_cmd",
+        "display_name": "Ascension Pickaxe",
+        "bedrock_options": {
+          "icon": "aicraft_ascension_pickaxe",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "definition",
+        "model": "aicraft:ascension_pickaxe",
+        "bedrock_identifier": "aicraft:aicraft_ascension_pickaxe_golden_pickaxe_model",
+        "display_name": "Ascension Pickaxe",
+        "bedrock_options": {
+          "icon": "aicraft_ascension_pickaxe",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 260101,
+        "bedrock_identifier": "aicraft:aicraft_citizentrial_pickaxe_gold_golden_pickaxe_cmd",
+        "display_name": "Hammer des vergessenen Steins",
+        "bedrock_options": {
+          "icon": "aicraft_citizentrial_pickaxe_gold",
+          "display_handheld": true
+        }
+      }
+    ],
+    "minecraft:golden_shovel": [
+      {
+        "type": "legacy",
+        "custom_model_data": 260104,
+        "bedrock_identifier": "aicraft:aicraft_citizentrial_shovel_gold_golden_shovel_cmd",
+        "display_name": "Spaten der vergessenen Erde",
+        "bedrock_options": {
+          "icon": "aicraft_citizentrial_shovel_gold",
+          "display_handheld": true
+        }
+      }
+    ],
+    "minecraft:golden_sword": [
+      {
+        "type": "legacy",
+        "custom_model_data": 260103,
+        "bedrock_identifier": "aicraft:aicraft_citizentrial_sword_gold_golden_sword_cmd",
+        "display_name": "Klinge der ersten Glut",
+        "bedrock_options": {
+          "icon": "aicraft_citizentrial_sword_gold",
+          "display_handheld": true
+        }
+      }
+    ],
+    "minecraft:iron_axe": [
+      {
+        "type": "legacy",
+        "custom_model_data": 260102,
+        "bedrock_identifier": "aicraft:aicraft_citizentrial_axe_iron_iron_axe_cmd",
+        "display_name": "Axt der alten Wurzeln",
+        "bedrock_options": {
+          "icon": "aicraft_citizentrial_axe_iron",
+          "display_handheld": true
+        }
+      }
+    ],
+    "minecraft:iron_chestplate": [
+      {
+        "type": "legacy",
+        "custom_model_data": 261201,
+        "bedrock_identifier": "aicraft:aicraft_seraph_iron_iron_chestplate_cmd",
+        "display_name": "Seraph-Brustplatte (iron)",
+        "bedrock_options": {
+          "icon": "aicraft_seraph_iron",
+          "protection_value": 6
+        }
+      }
+    ],
+    "minecraft:iron_hoe": [
+      {
+        "type": "legacy",
+        "custom_model_data": 260105,
+        "bedrock_identifier": "aicraft:aicraft_citizentrial_ancient_hoe_iron_hoe_cmd",
+        "display_name": "Antike Hacke",
+        "bedrock_options": {
+          "icon": "aicraft_citizentrial_ancient_hoe",
+          "display_handheld": true
+        }
+      }
+    ],
+    "minecraft:iron_pickaxe": [
+      {
+        "type": "legacy",
+        "custom_model_data": 250003,
+        "bedrock_identifier": "aicraft:aicraft_ascension_pickaxe_iron_pickaxe_cmd",
+        "display_name": "Ascension Pickaxe",
+        "bedrock_options": {
+          "icon": "aicraft_ascension_pickaxe",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "definition",
+        "model": "aicraft:ascension_pickaxe",
+        "bedrock_identifier": "aicraft:aicraft_ascension_pickaxe_iron_pickaxe_model",
+        "display_name": "Ascension Pickaxe",
+        "bedrock_options": {
+          "icon": "aicraft_ascension_pickaxe",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 260101,
+        "bedrock_identifier": "aicraft:aicraft_citizentrial_pickaxe_iron_iron_pickaxe_cmd",
+        "display_name": "Hammer des vergessenen Steins",
+        "bedrock_options": {
+          "icon": "aicraft_citizentrial_pickaxe_iron",
+          "display_handheld": true
+        }
+      }
+    ],
+    "minecraft:iron_shovel": [
+      {
+        "type": "legacy",
+        "custom_model_data": 260104,
+        "bedrock_identifier": "aicraft:aicraft_citizentrial_shovel_iron_iron_shovel_cmd",
+        "display_name": "Spaten der vergessenen Erde",
+        "bedrock_options": {
+          "icon": "aicraft_citizentrial_shovel_iron",
+          "display_handheld": true
+        }
+      }
+    ],
+    "minecraft:iron_sword": [
+      {
+        "type": "legacy",
+        "custom_model_data": 250002,
+        "bedrock_identifier": "aicraft:aicraft_morning_blade_iron_sword_cmd",
+        "display_name": "Morningblade",
+        "bedrock_options": {
+          "icon": "aicraft_morning_blade",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "definition",
+        "model": "aicraft:morning_blade",
+        "bedrock_identifier": "aicraft:aicraft_morning_blade_iron_sword_model",
+        "display_name": "Morningblade",
+        "bedrock_options": {
+          "icon": "aicraft_morning_blade",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 260103,
+        "bedrock_identifier": "aicraft:aicraft_citizentrial_sword_iron_iron_sword_cmd",
+        "display_name": "Klinge der ersten Glut",
+        "bedrock_options": {
+          "icon": "aicraft_citizentrial_sword_iron",
+          "display_handheld": true
+        }
+      }
+    ],
+    "minecraft:lodestone": [
+      {
+        "type": "legacy",
+        "custom_model_data": 100201,
+        "bedrock_identifier": "aicraft:aicraft_antique_ringstone_lodestone_cmd",
+        "display_name": "Antiker Ringstein",
+        "bedrock_options": {
+          "icon": "aicraft_antique_ringstone"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "aicraft:antique_ringstone",
+        "bedrock_identifier": "aicraft:aicraft_antique_ringstone_lodestone_model",
+        "display_name": "Antiker Ringstein",
+        "bedrock_options": {
+          "icon": "aicraft_antique_ringstone"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "aicraft:stargate_ring_active",
+        "bedrock_identifier": "aicraft:aicraft_stargate_ring_active_lodestone_model",
+        "display_name": "Aktiver Stargate-Ring",
+        "bedrock_options": {
+          "icon": "aicraft_stargate_ring_active"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "aicraft:stargate_ring_inactive",
+        "bedrock_identifier": "aicraft:aicraft_stargate_ring_inactive_lodestone_model",
+        "display_name": "Inaktiver Stargate-Ring",
+        "bedrock_options": {
+          "icon": "aicraft_stargate_ring_inactive"
+        }
+      }
+    ],
+    "minecraft:netherite_axe": [
+      {
+        "type": "legacy",
+        "custom_model_data": 260102,
+        "bedrock_identifier": "aicraft:aicraft_citizentrial_axe_netherite_netherite_axe_cmd",
+        "display_name": "Axt der alten Wurzeln",
+        "bedrock_options": {
+          "icon": "aicraft_citizentrial_axe_netherite",
+          "display_handheld": true
+        }
+      }
+    ],
+    "minecraft:netherite_chestplate": [
+      {
+        "type": "legacy",
+        "custom_model_data": 261205,
+        "bedrock_identifier": "aicraft:aicraft_seraph_netherite_netherite_chestplate_cmd",
+        "display_name": "Seraph-Brustplatte (netherite)",
+        "bedrock_options": {
+          "icon": "aicraft_seraph_netherite",
+          "protection_value": 8
+        }
+      }
+    ],
+    "minecraft:netherite_helmet": [
+      {
+        "type": "legacy",
+        "custom_model_data": 250004,
+        "bedrock_identifier": "aicraft:aicraft_witch_hat_netherite_helmet_cmd",
+        "display_name": "Hexenhut",
+        "bedrock_options": {
+          "icon": "aicraft_witch_hat"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "aicraft:witch_hat",
+        "bedrock_identifier": "aicraft:aicraft_witch_hat_netherite_helmet_model",
+        "display_name": "Hexenhut",
+        "bedrock_options": {
+          "icon": "aicraft_witch_hat"
+        }
+      }
+    ],
+    "minecraft:netherite_hoe": [
+      {
+        "type": "legacy",
+        "custom_model_data": 260105,
+        "bedrock_identifier": "aicraft:aicraft_citizentrial_ancient_hoe_netherite_hoe_cmd",
+        "display_name": "Antike Hacke",
+        "bedrock_options": {
+          "icon": "aicraft_citizentrial_ancient_hoe",
+          "display_handheld": true
+        }
+      }
+    ],
+    "minecraft:netherite_pickaxe": [
+      {
+        "type": "legacy",
+        "custom_model_data": 250003,
+        "bedrock_identifier": "aicraft:aicraft_ascension_pickaxe_netherite_pickaxe_cmd",
+        "display_name": "Ascension Pickaxe",
+        "bedrock_options": {
+          "icon": "aicraft_ascension_pickaxe",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "definition",
+        "model": "aicraft:ascension_pickaxe",
+        "bedrock_identifier": "aicraft:aicraft_ascension_pickaxe_netherite_pickaxe_model",
+        "display_name": "Ascension Pickaxe",
+        "bedrock_options": {
+          "icon": "aicraft_ascension_pickaxe",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 260101,
+        "bedrock_identifier": "aicraft:aicraft_citizentrial_pickaxe_netherite_netherite_pickaxe_cmd",
+        "display_name": "Hammer des vergessenen Steins",
+        "bedrock_options": {
+          "icon": "aicraft_citizentrial_pickaxe_netherite",
+          "display_handheld": true
+        }
+      }
+    ],
+    "minecraft:netherite_shovel": [
+      {
+        "type": "legacy",
+        "custom_model_data": 260104,
+        "bedrock_identifier": "aicraft:aicraft_citizentrial_shovel_netherite_netherite_shovel_cmd",
+        "display_name": "Spaten der vergessenen Erde",
+        "bedrock_options": {
+          "icon": "aicraft_citizentrial_shovel_netherite",
+          "display_handheld": true
+        }
+      }
+    ],
+    "minecraft:netherite_sword": [
+      {
+        "type": "legacy",
+        "custom_model_data": 250002,
+        "bedrock_identifier": "aicraft:aicraft_morning_blade_netherite_sword_cmd",
+        "display_name": "Morningblade",
+        "bedrock_options": {
+          "icon": "aicraft_morning_blade",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "definition",
+        "model": "aicraft:morning_blade",
+        "bedrock_identifier": "aicraft:aicraft_morning_blade_netherite_sword_model",
+        "display_name": "Morningblade",
+        "bedrock_options": {
+          "icon": "aicraft_morning_blade",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 260103,
+        "bedrock_identifier": "aicraft:aicraft_citizentrial_sword_netherite_netherite_sword_cmd",
+        "display_name": "Klinge der ersten Glut",
+        "bedrock_options": {
+          "icon": "aicraft_citizentrial_sword_netherite",
+          "display_handheld": true
+        }
+      }
+    ],
+    "minecraft:stone_axe": [
+      {
+        "type": "legacy",
+        "custom_model_data": 260102,
+        "bedrock_identifier": "aicraft:aicraft_citizentrial_axe_stone_stone_axe_cmd",
+        "display_name": "Axt der alten Wurzeln",
+        "bedrock_options": {
+          "icon": "aicraft_citizentrial_axe_stone",
+          "display_handheld": true
+        }
+      }
+    ],
+    "minecraft:stone_hoe": [
+      {
+        "type": "legacy",
+        "custom_model_data": 260105,
+        "bedrock_identifier": "aicraft:aicraft_citizentrial_ancient_hoe_stone_hoe_cmd",
+        "display_name": "Antike Hacke",
+        "bedrock_options": {
+          "icon": "aicraft_citizentrial_ancient_hoe",
+          "display_handheld": true
+        }
+      }
+    ],
+    "minecraft:stone_pickaxe": [
+      {
+        "type": "legacy",
+        "custom_model_data": 250003,
+        "bedrock_identifier": "aicraft:aicraft_ascension_pickaxe_stone_pickaxe_cmd",
+        "display_name": "Ascension Pickaxe",
+        "bedrock_options": {
+          "icon": "aicraft_ascension_pickaxe",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "definition",
+        "model": "aicraft:ascension_pickaxe",
+        "bedrock_identifier": "aicraft:aicraft_ascension_pickaxe_stone_pickaxe_model",
+        "display_name": "Ascension Pickaxe",
+        "bedrock_options": {
+          "icon": "aicraft_ascension_pickaxe",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 260101,
+        "bedrock_identifier": "aicraft:aicraft_citizentrial_pickaxe_stone_stone_pickaxe_cmd",
+        "display_name": "Hammer des vergessenen Steins",
+        "bedrock_options": {
+          "icon": "aicraft_citizentrial_pickaxe_stone",
+          "display_handheld": true
+        }
+      }
+    ],
+    "minecraft:stone_shovel": [
+      {
+        "type": "legacy",
+        "custom_model_data": 260104,
+        "bedrock_identifier": "aicraft:aicraft_citizentrial_shovel_stone_stone_shovel_cmd",
+        "display_name": "Spaten der vergessenen Erde",
+        "bedrock_options": {
+          "icon": "aicraft_citizentrial_shovel_stone",
+          "display_handheld": true
+        }
+      }
+    ],
+    "minecraft:stone_sword": [
+      {
+        "type": "legacy",
+        "custom_model_data": 250002,
+        "bedrock_identifier": "aicraft:aicraft_morning_blade_stone_sword_cmd",
+        "display_name": "Morningblade",
+        "bedrock_options": {
+          "icon": "aicraft_morning_blade",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "definition",
+        "model": "aicraft:morning_blade",
+        "bedrock_identifier": "aicraft:aicraft_morning_blade_stone_sword_model",
+        "display_name": "Morningblade",
+        "bedrock_options": {
+          "icon": "aicraft_morning_blade",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 260103,
+        "bedrock_identifier": "aicraft:aicraft_citizentrial_sword_stone_stone_sword_cmd",
+        "display_name": "Klinge der ersten Glut",
+        "bedrock_options": {
+          "icon": "aicraft_citizentrial_sword_stone",
+          "display_handheld": true
+        }
+      }
+    ],
+    "minecraft:wooden_axe": [
+      {
+        "type": "legacy",
+        "custom_model_data": 260102,
+        "bedrock_identifier": "aicraft:aicraft_citizentrial_axe_wood_wooden_axe_cmd",
+        "display_name": "Axt der alten Wurzeln",
+        "bedrock_options": {
+          "icon": "aicraft_citizentrial_axe_wood",
+          "display_handheld": true
+        }
+      }
+    ],
+    "minecraft:wooden_hoe": [
+      {
+        "type": "legacy",
+        "custom_model_data": 260105,
+        "bedrock_identifier": "aicraft:aicraft_citizentrial_ancient_hoe_wooden_hoe_cmd",
+        "display_name": "Antike Hacke",
+        "bedrock_options": {
+          "icon": "aicraft_citizentrial_ancient_hoe",
+          "display_handheld": true
+        }
+      }
+    ],
+    "minecraft:wooden_pickaxe": [
+      {
+        "type": "legacy",
+        "custom_model_data": 250003,
+        "bedrock_identifier": "aicraft:aicraft_ascension_pickaxe_wooden_pickaxe_cmd",
+        "display_name": "Ascension Pickaxe",
+        "bedrock_options": {
+          "icon": "aicraft_ascension_pickaxe",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "definition",
+        "model": "aicraft:ascension_pickaxe",
+        "bedrock_identifier": "aicraft:aicraft_ascension_pickaxe_wooden_pickaxe_model",
+        "display_name": "Ascension Pickaxe",
+        "bedrock_options": {
+          "icon": "aicraft_ascension_pickaxe",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 260101,
+        "bedrock_identifier": "aicraft:aicraft_citizentrial_pickaxe_wood_wooden_pickaxe_cmd",
+        "display_name": "Hammer des vergessenen Steins",
+        "bedrock_options": {
+          "icon": "aicraft_citizentrial_pickaxe_wood",
+          "display_handheld": true
+        }
+      }
+    ],
+    "minecraft:wooden_shovel": [
+      {
+        "type": "legacy",
+        "custom_model_data": 260104,
+        "bedrock_identifier": "aicraft:aicraft_citizentrial_shovel_wood_wooden_shovel_cmd",
+        "display_name": "Spaten der vergessenen Erde",
+        "bedrock_options": {
+          "icon": "aicraft_citizentrial_shovel_wood",
+          "display_handheld": true
+        }
+      }
+    ],
+    "minecraft:wooden_sword": [
+      {
+        "type": "legacy",
+        "custom_model_data": 250002,
+        "bedrock_identifier": "aicraft:aicraft_morning_blade_wooden_sword_cmd",
+        "display_name": "Morningblade",
+        "bedrock_options": {
+          "icon": "aicraft_morning_blade",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "definition",
+        "model": "aicraft:morning_blade",
+        "bedrock_identifier": "aicraft:aicraft_morning_blade_wooden_sword_model",
+        "display_name": "Morningblade",
+        "bedrock_options": {
+          "icon": "aicraft_morning_blade",
+          "display_handheld": true
+        }
+      },
+      {
+        "type": "legacy",
+        "custom_model_data": 260103,
+        "bedrock_identifier": "aicraft:aicraft_citizentrial_sword_wood_wooden_sword_cmd",
+        "display_name": "Klinge der ersten Glut",
+        "bedrock_options": {
+          "icon": "aicraft_citizentrial_sword_wood",
+          "display_handheld": true
+        }
+      }
+    ]
+  }
+}

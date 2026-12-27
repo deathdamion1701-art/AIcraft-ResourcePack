@@ -2,6 +2,6 @@ name: AIcraftPortalBridge
 id: aicraftportalbridge
 main: de.aicraft.portalbridge.PortalBridge
 api: 2.11.0
-version: 1.0.0
+version: 1.0.1
 authors:
   - AIcraft

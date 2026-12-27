@@ -1,4 +1,4 @@
-# AIcraft Portal Bridge 1.0.0
+# AIcraft Portal Bridge 1.0.1
 
 A Geyser extension, **not** a Bukkit plugin. Compiled against the exact
 Geyser-Spigot 2.12.2-b1351, commit 58c6313e8fab39991e7463d28e5182e7f98a64c4.
@@ -25,3 +25,13 @@ Elytras remain unchanged on Java; Bedrock flying items deliberately remain vanil
 
 Build: ./build.sh /path/to/Geyser-Spigot.jar. The source requires no third-party
 extension or dependency besides the supplied Geyser jar and its normal runtime.
+
+## 1.0.1 registry lifecycle fix
+The definition event runs before the Java entity registry is frozen. The old
+lookup was invalid at this point; registration now uses the mutable registry
+without reading or freezing it. Duplicate entries are rejected by Geyser.
+The offline RegistryLifecycleSelfTest reproduces the original exception using
+the exact Geyser JAR, exercises the corrected definition event, and verifies
+that duplicate entries do not overwrite existing definitions. Full Paper and
+Bedrock runtime tests remain necessary. The pack files and their hashes
+are unchanged.

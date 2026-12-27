@@ -7,6 +7,13 @@ anderen Java-Dateien bleiben unverändert. Bedrock enthält zusätzlich zu den
 bereits vorhandenen Gegenständen den leeren Holzkrug als Block und die fünf
 Portalzustände. Bepflanzte Töpfe bleiben Vanilla.
 
+## Bridge-Update 1.0.0 → 1.0.1
+Nur die alte PortalBridge-JAR aus dem extensions-Ordner entfernen und durch
+1.0.1 ersetzen. Java- und Bedrock-Packs, Mappings, SHA1-Werte und Konfiguration
+bleiben unverändert. MCXboxBroadcast bleibt installiert. Die korrigierte
+Definition wurde gegen die tatsächliche, noch nicht eingefrorene Geyser-Registry
+getestet; der vollständige Server-/PS5-Test steht noch aus.
+
 ## Einmalige Installation auf Nitrado
 Vorher die vorhandenen Dateien und die zwei Config-Dateien sichern. Das
 bisherige Bedrock-Pack und die bisherigen AIcraft-Zuordnungen nicht parallel
@@ -17,7 +24,7 @@ aktiv lassen. Fremde Geyser-Mappings und Erweiterungen unverändert lassen.
 | bedrock-pack.mcpack | plugins/Geyser-Spigot/packs/ |
 | aicraft-mappings.json | plugins/Geyser-Spigot/custom_mappings/ |
 | aicraft-blocks.json | plugins/Geyser-Spigot/custom_mappings/ |
-| AIcraft-PortalBridge-1.0.0-Geyser-2.12.2-b1351.jar | plugins/Geyser-Spigot/extensions/ |
+| AIcraft-PortalBridge-1.0.1-Geyser-2.12.2-b1351.jar | plugins/Geyser-Spigot/extensions/ |
 
 **Wichtig:** Die Bridge-JAR gehört in den Geyser-Ordner extensions, nicht in
 den Bukkit-Ordner plugins. Geyser-Spigot.jar und die vorhandene

@@ -46,20 +46,22 @@ public final class PortalBridge implements Extension {
     }
     @Subscribe public void define(GeyserDefineEntitiesEvent event) {
         if(!exact)return;
-        if(GeyserEntityType.ofVanilla(EntityType.ITEM_DISPLAY).definition().isPresent()) {
-            logger().warning("ItemDisplay bereits belegt; keine fremde Übersetzung überschrieben.");
-            return;
-        }
+        // Geyser's Java entity registry is intentionally mutable at both
+        // definition events. It cannot be looked up until after freeze().
+        // VanillaEntityType.Builder.build() registers atomically and the
+        // registry itself refuses duplicate IDs/keys before modifying entries.
+        // Never read or freeze Geyser's registry here.
         try {
             ENTITY=Identifier.of("aicraft:portal_display");
             CustomEntityDefinition d=CustomEntityDefinition.of(ENTITY);
             event.register(d);
             definition=(BedrockEntityDefinition)d;
-        } catch(RuntimeException e) { logger().error("Portal-Definition nicht registriert",e); }
+        } catch(RuntimeException|LinkageError e) { definition=null; logger().error("Portal-Definition nicht registriert",e); }
     }
 
     @Subscribe public void properties(GeyserDefineEntityPropertiesEvent event) {
         if(definition==null)return;
+        ready=false;
         try {
             MODE=(IntProperty)event.registerIntegerProperty(ENTITY,Identifier.of("aicraft:mode"),0,5,0);
             for(String k:new String[]{"yaw","lx","ly","lz","rx","ry","rz"})

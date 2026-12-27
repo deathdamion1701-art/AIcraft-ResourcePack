@@ -12,6 +12,9 @@ on:
       - 'aicraft-mappings.json'
       - 'scripts/build_portal_pack.py'
       - 'scripts/verify_portal_pack.py'
+      - 'scripts/verify_equipment_pack.py'
+      - 'tests/java-equipment-0.9.15/*.zip'
+      - 'AIcraft-ResourcePack-0.9.14-Nexus-Runentor.zip'
       - '.github/workflows/build-resource-pack.yml'
 permissions:
   contents: read
@@ -23,7 +26,12 @@ jobs:
       - run: python3 -m pip install pillow
       - name: Verify published files and rebuild from frozen bases
         run: |
-          python3 scripts/verify_portal_pack.py AIcraft-ResourcePack-0.9.12-Nexus2.zip bedrock/bases/AIcraft-Bedrock-0.9.13.mcpack .
+          python3 scripts/verify_equipment_pack.py
+          mkdir -p /tmp/portal-published
+          cp AIcraft-ResourcePack-0.9.14-Nexus-Runentor.zip /tmp/portal-published/server-pack.zip
+          printf '%s\n' fb4ac4bc95eb1f5378442bce9de0607c504359d9 > /tmp/portal-published/server-pack.sha1
+          cp bedrock-pack.mcpack bedrock-pack.sha1 aicraft-mappings.json aicraft-blocks.json /tmp/portal-published/
+          python3 scripts/verify_portal_pack.py AIcraft-ResourcePack-0.9.12-Nexus2.zip bedrock/bases/AIcraft-Bedrock-0.9.13.mcpack /tmp/portal-published
           python3 scripts/build_portal_pack.py --java AIcraft-ResourcePack-0.9.12-Nexus2.zip --bedrock bedrock/bases/AIcraft-Bedrock-0.9.13.mcpack --output /tmp/portal-rebuild
           cp aicraft-mappings.json aicraft-blocks.json /tmp/portal-rebuild/
           python3 scripts/verify_portal_pack.py AIcraft-ResourcePack-0.9.12-Nexus2.zip bedrock/bases/AIcraft-Bedrock-0.9.13.mcpack /tmp/portal-rebuild
@@ -33,7 +41,7 @@ jobs:
           from zipfile import ZipFile
           import io
           for file in ('server-pack.zip', 'bedrock-pack.mcpack'):
-              with ZipFile(file) as a, ZipFile(Path('/tmp/portal-rebuild')/file) as b:
+              with ZipFile(Path('/tmp/portal-published')/file) as a, ZipFile(Path('/tmp/portal-rebuild')/file) as b:
                   assert set(a.namelist()) == set(b.namelist()), file
                   for n in a.namelist():
                       x,y=a.read(n),b.read(n)

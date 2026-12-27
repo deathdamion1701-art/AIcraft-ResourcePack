@@ -1,7 +1,5 @@
-# Java Equipment Test 0.9.15 (noch keine Serverfreigabe)
+# Java 0.9.15 – feste Download-Adresse korrigiert
 
-Basis ist das aktive server-pack.zip 0.9.14. Lediglich drei Mithril-PNGs (leicht grünere Silberpalette, identische UV-Map/Alpha), die Modellumschaltung des Hexenhuts über den CMD-Pfad und die Packbeschreibung wurden geändert. Alle übrigen Assets einschließlich Portalen und sonstigen Relikten sind bytegleich.
+Der Client-Log vom 27.12.2026 bestätigte: Der Server bot SHA1 5c8dc3866db88cc56d1625c54d2f91bdde85e874 an, aber lud die bisherige feste URL `main/server-pack.zip`. Diese enthielt noch 0.9.14. Jetzt sind die feste URL und die versionierte Test-URL byteidentisch und haben den angebotenen SHA1. Die bisherige 0.9.14 bleibt als AIcraft-ResourcePack-0.9.14-Nexus-Runentor.zip archiviert.
 
-Die Datei ist **ein Testkandidat**, kein Ersatz für server-pack.zip. Offline im Java-Client testbar. Die Hexenhut-Umschaltung greift erst, wenn die Ausrüstung beim Head-Rendering kein normales Netherite-Rüstungsasset erzwingt. Die beiden fehlenden Elytra-Rückenmodelle und Rüstungsständer sind noch nicht bestätigt oder vollständig gelöst: dafür sind die Equip-/Clientdaten zu prüfen. Das optionale Java-Pack und die Vanilla-Anzeige ohne Pack müssen erhalten bleiben.
-
-Keine Änderung von server.properties, Nexus-SHA1, Geyser, PortalBridge oder Bedrock-ElytraBridge. Kein Neustart nötig; nicht auf den Live-Server installieren, bis die kombinierte Freigabe und Hash-Abstimmung vorliegen.
+Die EquipmentBridge bleibt im standardmäßig ausgeschalteten Testmodus; die Bedrock-Dateien sind unverändert. Kein Serverneustart erforderlich, wenn der bereits laufende Server die feste URL und den neuen SHA1 anbietet. Siehe INSTALLATION-0.9.15.md.

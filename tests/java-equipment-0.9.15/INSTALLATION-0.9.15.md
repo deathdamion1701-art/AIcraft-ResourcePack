@@ -5,14 +5,14 @@ Nur für Paper 26.3 und den vorhandenen Geyser-Spigot 2.12.2-b1351 (58c6313).
 - [PacketEvents 2.15.0 (offizielle Spigot-JAR)](https://github.com/retrooper/packetevents/releases/download/v2.15.0/packetevents-spigot-2.15.0.jar) → `plugins/`. SHA256: `dbb8c7220f8ba5ef693e1d3c2296d42845d6a6d707a39ad5ab8599cceee92295`.
 - [AIcraft-EquipmentBridge-1.0.0-TEST.jar](AIcraft-EquipmentBridge-1.0.0-TEST.jar) → `plugins/`.
 - [AIcraft-PortalBridge-1.0.2-Geyser-2.12.2-b1351.jar](AIcraft-PortalBridge-1.0.2-Geyser-2.12.2-b1351.jar) → `plugins/Geyser-Spigot/extensions/`. Vorher die alte PortalBridge 1.0.1 aus diesem Ordner entfernen (sichern), nicht beide gleichzeitig installieren.
-- Minecraft lädt das Java-Pack über die neue separate URL unten. Die ZIP nicht in den Geyser-Packs-Ordner legen.
+- Minecraft lädt das Java-Pack über die feste server-pack.zip-URL unten. Die versionierte Test-URL enthält dieselbe Datei. Die ZIP nicht in den Geyser-Packs-Ordner legen.
 - Alle anderen vorhandenen Plugins, MCXboxBroadcast, AIcraft-ElytraBridge, Bedrock-Packs, Geyser-Konfiguration, Mappings und bisherigen Java- und Bedrock-Pakete bleiben unverändert.
 
 ## 2. Konfiguration vor dem einmaligen Neustart
 Sicherung der vorhandenen server.properties und Nexus-config.yml erstellen. In server.properties nur diese Werte anpassen; andere Zeilen belassen:
 
 ```properties
-resource-pack=https\://raw.githubusercontent.com/deathdamion1701-art/AIcraft-ResourcePack/main/tests/java-equipment-0.9.15/AIcraft-ResourcePack-0.9.15-Java-Equipment-Test.zip
+resource-pack=https\://raw.githubusercontent.com/deathdamion1701-art/AIcraft-ResourcePack/main/server-pack.zip
 resource-pack-id=bc109b89-d67a-3614-a86a-e994aaf34c67
 resource-pack-sha1=5c8dc3866db88cc56d1625c54d2f91bdde85e874
 require-resource-pack=false
@@ -26,7 +26,7 @@ resource-pack-id: 'bc109b89-d67a-3614-a86a-e994aaf34c67'
 resource-pack-sha1: '5c8dc3866db88cc56d1625c54d2f91bdde85e874'
 ```
 
-Das alte server-pack.zip bleibt unter der bisherigen URL verfügbar; auch die alten SHA1-Dateien bleiben unverändert. PortalBridge 1.0.2 akzeptiert beide konkreten SHA1-Werte, Bedrock-Packs bleiben identisch. Ein vollständiger Neustart im Wartungsfenster; kein /reload.
+Die feste URL verweist jetzt auf 0.9.15 und die SHA1 stimmt mit der Serverkonfiguration überein. Das alte 0.9.14-Paket bleibt separat archiviert. PortalBridge 1.0.2 akzeptiert beide konkreten SHA1-Werte, Bedrock-Packs bleiben identisch. Ein vollständiger Neustart im Wartungsfenster; kein /reload.
 
 ## 3. Test (noch nicht für alle)
 Im Log muss AIcraft-EquipmentBridge "Sicherer Testmodus" anzeigen. Bei Fehler keine Freigabe.
@@ -42,7 +42,7 @@ Im Log muss AIcraft-EquipmentBridge "Sicherer Testmodus" anzeigen. Bei Fehler ke
 
 ## 4. Abbruch/Rollback
 Bei Problemen `/equipmentbridge all off` (deaktiviert auch Testfreigaben), neu verbinden; echte Items bleiben unverändert. Wenn ein Fehlerstatus erscheint, nicht erneut aktivieren.
-Bei allgemeinen Pack-/Geyser-Problemen alte URL, SHA1 und Nexus-SHA1 wiederherstellen und beim nächsten vollständigen Neustart EquipmentBridge und PacketEvents entfernen (falls keine andere Abhängigkeit). Die aktualisierte PortalBridge akzeptiert auch das alte Pack; alternativ die gesicherte Version wiederherstellen. Alte Java-URL: https://raw.githubusercontent.com/deathdamion1701-art/AIcraft-ResourcePack/main/server-pack.zip ; alter SHA1: fb4ac4bc95eb1f5378442bce9de0607c504359d9.
+Bei allgemeinen Pack-/Geyser-Problemen alte URL, SHA1 und Nexus-SHA1 wiederherstellen und beim nächsten vollständigen Neustart EquipmentBridge und PacketEvents entfernen (falls keine andere Abhängigkeit). Die aktualisierte PortalBridge akzeptiert auch das alte Pack; alternativ die gesicherte Version wiederherstellen. Rollback-URL: https://raw.githubusercontent.com/deathdamion1701-art/AIcraft-ResourcePack/main/AIcraft-ResourcePack-0.9.14-Nexus-Runentor.zip ; alter SHA1: fb4ac4bc95eb1f5378442bce9de0607c504359d9.
 
 ## 5. Prüfstatus
 - Java-Bridge gegen 26.3-API und das offizielle, SHA256-geprüfte PacketEvents-Release kompiliert.

@@ -1,0 +1,3 @@
+4fb5253982f225306bf32dc6fa67f7e783698766056ca40028b4ce93d0fd0a47  AIcraft-EquipmentBridge-1.0.0-TEST.jar
+f62bf4e60afb8bc42ea938997505090c9daf9dbefb7e7aa5f1e2ec509c1ef746  AIcraft-PortalBridge-1.0.2-Geyser-2.12.2-b1351.jar
+4a664593de62e5c7d39e6ae52996b9e493d722a896ebf5152cb91f0ce83ffc8f  AIcraft-EquipmentBridge-1.0.0-TEST-MAVEN.zip

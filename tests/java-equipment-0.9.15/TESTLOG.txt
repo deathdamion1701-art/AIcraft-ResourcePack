@@ -1,0 +1,12 @@
+PASS himmels_elytra including wire codec
+PASS mithril_elytra including wire codec
+PASS drachen_elytra including wire codec
+PASS schatten_elytra including wire codec
+PASS birthday_elytra including wire codec
+PASS witch_hat including wire codec
+PASS netherit_seraph_elytra including wire codec
+PASS pack gate, seven variants, vanilla, other model, immutability
+PASS: exact Geyser build, Java 0.9.14 and Bedrock digests, model IDs, metadata signatures
+PASS: exact Geyser build, Java 0.9.15 and Bedrock digests, model IDs, metadata signatures
+PASS: reproduced original b1351 pre-freeze exception; corrected define callback registered once; actual registry duplicate protection verified
+No live client/server integration test performed.

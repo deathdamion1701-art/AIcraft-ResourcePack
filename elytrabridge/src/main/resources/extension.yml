@@ -1,0 +1,7 @@
+name: AIcraftElytraBridge
+id: aicraftelytrabridge
+main: de.aicraft.elytrabridge.ElytraBridge
+api: 2.11.0
+version: 1.0.0
+authors:
+  - AIcraft

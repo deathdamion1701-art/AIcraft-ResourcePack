@@ -1,0 +1,8 @@
+[
+  {"id":1,"key":"himmels_elytra","cmd":5001,"name":"Himmelselytra"},
+  {"id":2,"key":"mithril_elytra","cmd":5002,"name":"Mithrilelytra"},
+  {"id":3,"key":"drachen_elytra","cmd":5003,"name":"Drachenelytra"},
+  {"id":4,"key":"schatten_elytra","cmd":5004,"name":"Schattenelytra"},
+  {"id":5,"key":"netherit_seraph_elytra","cmd":5011,"name":"Netherit-Seraph-Elytra"},
+  {"id":6,"key":"birthday_elytra","cmd":250001,"name":"Geburtstagselytra"}
+]

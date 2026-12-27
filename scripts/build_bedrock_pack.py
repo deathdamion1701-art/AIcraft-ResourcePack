@@ -5,7 +5,7 @@ from collections import defaultdict
 from pathlib import Path
 from uuid import UUID
 
-RELEASE = (0, 9, 12)
+RELEASE = (0, 9, 13)
 HEADER_UUID = "23fdc074-b77d-4c62-9bed-1efa323f0255"
 MODULE_UUID = "131486f2-5601-4add-a411-e6c2588e548b"
 NAMES = {
@@ -67,7 +67,7 @@ def build(base, out):
             "format_version": 2,
             "header": {
                 "name": "AIcraft – Die Alte Welt (Bedrock)",
-                "description": "0.9.12 Bedrock Foundation: CitizenTrial, Relikte und Seraph",
+                "description": "0.9.13 Bedrock: Holzkrug auch als platzierter Block",
                 "uuid": HEADER_UUID, "version": list(RELEASE), "min_engine_version": [1, 21, 0],
             },
             "modules": [{"type": "resources", "uuid": MODULE_UUID, "version": list(RELEASE)}],
@@ -163,13 +163,71 @@ def build(base, out):
             key,_=copy_icon(model)
             add_v2("minecraft:lodestone",model,key,direct="aicraft:"+model)
 
-        # Flower pot inventory icon only. Do not replace the shared placed pot geometry/texture:
-        # planted flowers must stay normal, including flowering azalea.
+        # Keep the working inventory icon. The placed empty pot gets a separate custom
+        # block and terrain texture; no vanilla Bedrock terrain texture is overwritten.
         vanilla = assets/"minecraft/textures/item/flower_pot.png"
         dst=pack/"textures/items/flower_pot.png"
         shutil.copyfile(vanilla,dst)
         atlas["flower_pot"]={"textures":"textures/items/flower_pot"}
         dump(pack/"textures/item_texture.json",{"resource_pack_name":"aicraft_bedrock","texture_name":"atlas.items","texture_data":atlas})
+
+        # Convert the approved Java wooden jug block, retaining all nine cuboids and
+        # their source UV rectangles. Bedrock block origins are centered on X/Z.
+        jug = json.loads((assets/"minecraft/models/block/flower_pot.json").read_text())
+        texture_id = jug["textures"]["wood"]
+        namespace, location = texture_id.split(":",1)
+        texture = assets/namespace/"textures"/(location+".png")
+        tw,th = png_dimensions(texture)
+        jug_path = "textures/blocks/aicraft/wooden_jug"
+        target = pack/(jug_path+".png")
+        target.parent.mkdir(parents=True,exist_ok=True)
+        shutil.copyfile(texture,target)
+        geom_id = "geometry.aicraft.wooden_jug"
+        terrain_key = "aicraft_wooden_jug"
+        cubes = []
+        for element in jug["elements"]:
+            assert not element.get("rotation"), "rotated jug elements need explicit conversion"
+            lo,hi = element["from"],element["to"]
+            cube = {"origin":[lo[0]-8,lo[1],lo[2]-8],
+                    "size":[hi[i]-lo[i] for i in range(3)],"uv":{}}
+            for face, face_data in element["faces"].items():
+                assert face_data.get("texture")=="#wood"
+                assert not face_data.get("rotation")
+                u,v,u_end,v_end=face_data["uv"]
+                cube["uv"][face]={"uv":[u*tw/16,v*th/16],"uv_size":[(u_end-u)*tw/16,(v_end-v)*th/16]}
+            cubes.append(cube)
+        dump(pack/"models/blocks/aicraft_wooden_jug.geo.json",{
+            "format_version":"1.12.0","minecraft:geometry":[{
+                "description":{"identifier":geom_id,"texture_width":tw,"texture_height":th,
+                               "visible_bounds_width":2,"visible_bounds_height":2,"visible_bounds_offset":[0,0.5,0]},
+                "bones":[{"name":"jug","pivot":[0,0,0],"cubes":cubes}]
+            }]
+        })
+        dump(pack/"textures/terrain_texture.json",{
+            "resource_pack_name":"aicraft_bedrock","texture_name":"atlas.terrain",
+            "padding":8,"num_mip_levels":4,"texture_data":{terrain_key:{"textures":jug_path}}
+        })
+        # Block mappings have their own format (1), independent of custom-item
+        # mapping version. On Java, the empty flower pot has exactly one state.
+        # only_override_states prevents the block mapping from replacing the item.
+        # Every minecraft:potted_* state remains untouched.
+        block_mappings = {"format_version":1,"blocks":{
+            "minecraft:flower_pot":{
+                "name":"aicraft_wooden_jug",
+                "display_name":"Holzkrug",
+                "geometry":geom_id,
+                "material_instances":{"*":{"texture":terrain_key,"render_method":"alpha_test",
+                                           "face_dimming":True,"ambient_occlusion":True}},
+                "light_dampening":0,
+                "interactable":True,
+                "only_override_states":True,
+                "included_in_creative_inventory":False
+            }
+        }}
+        dump(out/"aicraft-blocks.json",block_mappings)
+        assert list(block_mappings["blocks"])==["minecraft:flower_pot"]
+        assert len(cubes)==len(jug["elements"])
+        assert (pack/(jug_path+".png")).read_bytes()==texture.read_bytes()
 
         # Include the existing witch-hat shape as separate geometry by texture group.
         # This is an equipment-only attachable, using the original 6 elements and source textures.

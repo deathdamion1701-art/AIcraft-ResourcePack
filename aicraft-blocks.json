@@ -1,0 +1,22 @@
+{
+  "format_version": 1,
+  "blocks": {
+    "minecraft:flower_pot": {
+      "name": "aicraft_wooden_jug",
+      "display_name": "Holzkrug",
+      "geometry": "geometry.aicraft.wooden_jug",
+      "material_instances": {
+        "*": {
+          "texture": "aicraft_wooden_jug",
+          "render_method": "alpha_test",
+          "face_dimming": true,
+          "ambient_occlusion": true
+        }
+      },
+      "light_dampening": 0,
+      "interactable": true,
+      "only_override_states": true,
+      "included_in_creative_inventory": false
+    }
+  }
+}

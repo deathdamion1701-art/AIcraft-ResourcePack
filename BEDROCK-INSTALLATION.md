@@ -1,6 +1,6 @@
-# AIcraft ResourcePack 0.9.12 – Bedrock Foundation
+# AIcraft ResourcePack 0.9.13 – Bedrock Holzkrug-Fix
 
-Separates Testpaket für Geyser-Spigot (PlayStation, Xbox, Windows Bedrock, Android).
+Separates aktualisiertes Testpaket für Geyser-Spigot (PlayStation, Xbox, Windows Bedrock, Android).
 Das vorhandene Java-Paket `server-pack.zip` bleibt unverändert. Dieses Paket ist
 kein Ersatz für Java und wird nicht in server.properties als Java-Pack gesetzt.
 
@@ -12,12 +12,15 @@ kein Ersatz für Java und wird nicht in server.properties als Java-Pack gesetzt.
    - ab Geyser **2.9.3** (Build 1062): `aicraft-mappings.json` (Format 2).
    - ältere Geyser-Versionen mit Custom-Item-Unterstützung: `aicraft-mappings-v1.json` (Format 1, nur CMD).
      Besser auf eine zur Server- und Bedrock-Version passende aktuelle Version aktualisieren.
-   Nicht beide gleichzeitig installieren. Existierende Zuordnungen anderer Plugins erhalten;
+   Nicht beide Item-Mappings gleichzeitig installieren. Existierende Zuordnungen anderer Plugins erhalten;
    vor dem produktiven Einsatz prüfen, ob sie dieselben Gegenstände / CMD-Bereiche beanspruchen.
-4. In der Geyser-config.yml die vorhandene Einstellung `enable-custom-content: true`
+4. Zusätzlich `aicraft-blocks.json` in den gleichen Ordner `custom_mappings/` legen.
+   Diese Datei enthält nur einen Block und ist keine zweite Item-Mapping-Datei.
+   Bereits vorhandene Item-Mappings bleiben unverändert.
+5. In der Geyser-config.yml die vorhandene Einstellung `enable-custom-content: true`
    kontrollieren (bei älteren Builds kann sie anders heißen).
    `force-resource-packs: true` kontrollieren, falls das Pack verpflichtend sein soll.
-5. Beim nächsten geplanten Server-Neustart Geyser laden lassen. Danach den Bedrock-Spieler
+6. Beim nächsten geplanten Server-Neustart Geyser laden lassen. Danach den Bedrock-Spieler
    neu verbinden und das Paket akzeptieren. In der Geyser-Konsole auf Fehler prüfen.
 
 ## Inhalt und Grenzen
@@ -36,8 +39,15 @@ kein Ersatz für Java und wird nicht in server.properties als Java-Pack gesetzt.
   Gleiten verhindern. Java-Elytren bleiben unverändert.
 - Nexus-Portale und Stargate-Weltringe nutzen Java Display-Entities. Sie benötigen
   gesonderte Geyser-Entity-Unterstützung; das Pack allein zeichnet sie nicht.
-- Der Holzkrug ist nur als Inventar-/Hand-Icon umgesetzt. Platzierte Blumentöpfe
-  bleiben Bedrock-Vanilla, damit bepflanzte Töpfe ihre normale Darstellung behalten.
+- Der Holzkrug verwendet jetzt auch als platzierter leerer Blumentopf das aus Java
+  übernommene Modell mit neun Elementen. Nur `minecraft:flower_pot` wird
+  in Geyser überschrieben; alle `minecraft:potted_*` Blöcke bleiben unverändert.
+  Die Inventar-Grafik bleibt unverändert. In Bedrock bitte Setzen, Bepflanzen,
+  Entfernen der Pflanze und erneutes Betreten der Welt testen.
+  Geyser sendet für leere Töpfe weiterhin einen FlowerPot-Block-Entity-Tag;
+  ob der Bedrock-Client die Geometrie wie gewünscht anzeigt, muss praktisch geprüft werden.
+  Falls das Einsetzen einer Pflanze Probleme macht, nur `aicraft-blocks.json`
+  entfernen und Geyser beim nächsten Neustart neu laden lassen.
 - Neue Relikte, die im aktuellen Java-Pack nicht enthalten sind, werden nicht erfunden.
 
 ## Prüfsummen
@@ -47,4 +57,5 @@ Packs keine manuell eingetragene SHA-1-Prüfsumme; die Datei dient der Kontrolle
 
 Quellen: https://geysermc.org/wiki/geyser/packs/ und
 https://geysermc.org/wiki/geyser/custom-items/ und
+https://geysermc.org/wiki/geyser/custom-blocks/ und
 https://geysermc.org/wiki/other/rainbow/

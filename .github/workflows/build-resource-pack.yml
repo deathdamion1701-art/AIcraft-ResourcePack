@@ -1,45 +1,45 @@
-name: Build AIcraft Resource Pack
-
+name: Verify AIcraft Resource Pack
 on:
   workflow_dispatch:
   push:
     branches: [main]
     paths:
-      - "scripts/build_citizentrial_pack.py"
-      - "scripts/build_seraph_armor.py"
-      - "scripts/build_nexus2_pack.py"
-      - ".github/workflows/build-resource-pack.yml"
-
+      - 'server-pack.zip'
+      - 'bedrock-pack.mcpack'
+      - 'server-pack.sha1'
+      - 'bedrock-pack.sha1'
+      - 'aicraft-blocks.json'
+      - 'aicraft-mappings.json'
+      - 'scripts/build_portal_pack.py'
+      - 'scripts/verify_portal_pack.py'
+      - '.github/workflows/build-resource-pack.yml'
 permissions:
-  contents: write
-
+  contents: read
 jobs:
-  build-pack:
+  verify-pack:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout
-        uses: actions/checkout@v4
-
-      - name: Install image builder
-        run: python3 -m pip install pillow
-
-      - name: Build updated pack
-        run: python3 scripts/build_citizentrial_pack.py
-
-      - name: Add Nexus portal models
-        run: python3 scripts/build_nexus2_pack.py --base AIcraft-ResourcePack-0.9.10-Seraph-Elegant-B.zip --publish
-
-      - name: Commit generated packs
+      - uses: actions/checkout@v4
+      - run: python3 -m pip install pillow
+      - name: Verify published files and rebuild from frozen bases
         run: |
-          git config user.name "AIcraft Pack Builder"
-          git config user.email "actions@users.noreply.github.com"
-          git add AIcraft-ResourcePack-0.9.10-Seraph-Elegant-B.zip
-          git add AIcraft-ResourcePack-0.9.12-Nexus2.zip
-          git add server-pack.zip
-          git add server-pack.sha1
-          if git diff --cached --quiet; then
-            echo "No pack changes."
-            exit 0
-          fi
-          git commit -m "Build resource pack 0.9.12 with Nexus 2 portals"
-          git push
+          python3 scripts/verify_portal_pack.py AIcraft-ResourcePack-0.9.12-Nexus2.zip bedrock/bases/AIcraft-Bedrock-0.9.13.mcpack .
+          python3 scripts/build_portal_pack.py --java AIcraft-ResourcePack-0.9.12-Nexus2.zip --bedrock bedrock/bases/AIcraft-Bedrock-0.9.13.mcpack --output /tmp/portal-rebuild
+          cp aicraft-mappings.json aicraft-blocks.json /tmp/portal-rebuild/
+          python3 scripts/verify_portal_pack.py AIcraft-ResourcePack-0.9.12-Nexus2.zip bedrock/bases/AIcraft-Bedrock-0.9.13.mcpack /tmp/portal-rebuild
+          python3 - <<'PY'
+          from PIL import Image
+          from pathlib import Path
+          from zipfile import ZipFile
+          import io
+          for file in ('server-pack.zip', 'bedrock-pack.mcpack'):
+              with ZipFile(file) as a, ZipFile(Path('/tmp/portal-rebuild')/file) as b:
+                  assert set(a.namelist()) == set(b.namelist()), file
+                  for n in a.namelist():
+                      x,y=a.read(n),b.read(n)
+                      if n.endswith('.png'):
+                          p,q=Image.open(io.BytesIO(x)).convert('RGBA'),Image.open(io.BytesIO(y)).convert('RGBA')
+                          assert p.size==q.size and p.tobytes()==q.tobytes(), n
+                      else:
+                          assert x==y, n
+          PY
